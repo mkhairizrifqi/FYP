@@ -1,0 +1,675 @@
+project_area,project_title,supervisor
+recommendation system,stem stream education recommendation for upper secondary schools system using linear regression,Ts. Dr. Jamaluddin Bin Haji Jasmis
+natural language processing,malay stance detection of political discourse using transformer approach,Pn Salehah Binti Hamzah
+image processing,viseme to phoneme mapping for visual speech decoding using deep learning,Pn Rosniza Binti Roslan
+natural language processing,emotion detection for malay dialogue language using deep learning,Pn Salehah Binti Hamzah
+image processing,real time network intrusion detection system using images processing on wireless environment,Pn Hajar Izzati Mohd Ghazali
+image processing,real time hand gesture recognition system for virtual mouse control using landmark based transformer,Dr Raseeda Hamzah
+big data analytics,forecasting public sentiment trends on celebrity posts from x platform using machine learning techniques,En. Khairul Nizam Bin Abd Halim
+virtual reality,immersive virtual reality of historical timeline for secondary school,Pn Zamlina Abdullah
+image processing,a real time mobile application for automated wall defect detection using yolov12,Dr Raseeda Hamzah
+mobile application,muslimah period tracker an islamic based menstrual management app,Pn Nor Azida Binti Mohamed Noh
+optimization,multidrones path optimization system for agriculture,En Sulaiman Bin Mahzan
+natural language processing,generative ai learning system with engagement features using retrieval augmented generation rag,Dr. Noor Hasimah Ibrahim Teo
+recommendation system,a hybrid grocery recommender system for budget friendly and halal conscious shopping in malaysia,Miss Siti Fatimah Binti Mohd Rum
+image processing,real time forensic analysis of lip prints with gender identification using yolov8 and swin transformer variants,Dr. Raihah Binti Aminuddin
+recommendation system,game recommendation system using machine learning based on user preferences and game reviews,Encik Mohd Taufik Bin Mishan
+big data analytics,real time price and trend analysis using machine learning across different online shopping platforms in malaysia,Pn Nor Azida Binti Mohamed Noh
+image processing,identification and classification of malaysian herbs using an ensemble of convolutional neural network and support vector machines for biological recording herbal recommendation and species preservation,Pn Rosniza Binti Roslan
+game based learning,avialearn a game based learning solution to promote avian and environmental awareness in malaysia,Pn Nor Azida Binti Mohamed Noh
+big data analytics,deep learning based hero and item recommendation for mobile legends bang bang using sasrec and 1d cnn,En. Mohammad Bakri Bin Che Haron
+big data analytics,an explainable machine learning model for early prediction of student dropout,Pn Nor Fadilah Tahar @ Yusoff
+big data analytics,ai powered mobile app for tracking university students expenses and spending personalities,En.Khairul Nizam Bin Abd Halim
+natural language processing,automated final year project title similarity and supervisor matching system for effective project allocation using large language model approach,Dr. Noor Hasimah Ibrahim Teo
+recommendation system,collaborative recommender system for malay animated movies and series,Pn Azlin Binti Dahlan
+natural language processing,a hybrid profile analyzer and prediction system for modern hr recruitment,Miss Siti Fatimah Binti Mohd Rum
+recommendation system,findmystayuitm offcampus house rental recommendation system for uitm students,Pn Nor Fadilah Tahar @ Yusoff
+big data analytics,stress indicator analysis and trend comparison,Pn Nurazian Binti Mior Dahalan
+big data analytics,automated screening and leave forecasting system for hr management using negative binomial regression,En. Mohammad Bakri Bin Che Haron
+optimization,real time portfolio optimization on malaysian stock market using whale optimization algorithm based technique,En Sulaiman Bin Mahzan
+big data analytics,malaysian crime hotspot mapping using lstm with real time alert visualization,Pn Nurazian Binti Mior Dahalan
+natural language processing,fake product review detection using machine learning and sentiment behavioral analysis,Miss Siti Fatimah Binti Mohd Rum
+aspect-based sentiment analysis,aspect based sentiment analysis on user reviews of skincare product using support vector machine,Pn. Nurazian Binti Mior Dahalan
+recommendation system,intelligent academic guidance uitm programme recommender system for diploma and degree students,Encik Mohd Taufik Bin Mishan
+big data analytics,smart mobile application for household expense tracking and pattern analysis,En. Khairul Nizam Bin Abd Halim
+mobile application,safety companion app for women using rule based decision,Pn Nor Azida Binti Mohamed Noh
+image processing,web based cat breed identification system for pet shops using integrated deep learning,Dr Raseeda Hamzah
+big data analytics,prerelease movie success predictions using multisource data analysis,En. Mohammad Bakri Bin Che Haron
+natural language processing,ai peer contribution evaluation using behavioural and textual data,Dr Habibah Ismail
+mobile application,secure mobile marketplace for uitm jasin students using domain based email authentication and otp verification algorithm,Pn Nor Azida Binti Mohamed Noh
+machine learning,forecasting tourism demand in melaka using machine learning,Pn Nor Fadilah Tahar @ Yusoff
+big data analytics,development of a lowcost predictive maintenance prototype using esp32 and iot sensors for real time machine data acquisition,Pn. Nor Fadilah Tahar @ Yusoff
+recommendation system,plantmatch a web based recommendation system for selecting suitable plants for living environments,Miss Siti Fatimah Binti Mohd Rum
+image processing,binbuddy ai based recycling classifier for identifying and classifying recyclable household waste via image recognition,Pn Hajar Izzati Binti Mohd Ghazalli
+machine learning,solgen forecasting solar power generation in smart grids using psosvr,Pn. Nor Fadilah Tahar @ Yusoff
+image processing,deep learning plant recommendation from soil image and sunlight,Dr. Ahmad Firdaus Ahmad Fadzil
+natural language processing,smart grade ai an automated marking system and personalized feedback for open ended type questions using large language model and retrieval augmented generation,Dr. Noor Hasimah Ibrahim Teo
+image processing,pneumonia diagnosis using convolutional neural networks with explainable ai techniques,Nurnabilah Abu Mangshor
+recommendation system,shoespro running shoes for road runner recommendation system using contentbased filtering and knowledge graph,Sir Zainal Fikri Bin Zamzuri
+natural language processing,subjectivity detection of product technology review by influencer using deep learning,Pn. Salehah Binti Hamzah
+deep learning,lexgraph automated extraction and structuring of malaysian legislation using knowledge graph for enhanced legal research,Prof. Madya Ts. Dr. Khyrina Airin Fariza Abu Samah
+recommendation system,hyscentprint a hybrid clustering and scent fingerprint predictive recommendation system for personalized perfume matching,Prof. Madya Ts. Dr. Khyrina Airin Fariza Abu Samah
+optimization,auxiliary police optimization tracking route system in uitm,Pn.Nur Nabilah Binti Abu Mangshor
+recommendation system,greenchoice intelligent hybrid recommender for ecofriendly electronics,Miss Siti Fatimah Binti Mohd Rum
+machine learning,beafit a fitness monitoring application with performance analysis and prediction using random forest,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,smartscholar scholarship application prediction system using deep learning,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,halal ingredient risk scanner,Dr. Khairul Nurmazianna Binti Ismail
+game based learning,ai congkak tutor a reinforcement learning webbased platform for congkak education and gameplay,Dr. Khairul Nurmazianna Binti Ismail
+recommendation system,mystudyguide adaptive study resource recommender using fslsm contentbased filtering and linucb,Pn. Nor Fadilah Tahar @ Yusoff
+recommendation system,green wise degradable product recommender system using content based filtering and support vector machine,Ts. Dr. Jamaluddin Bin Haji Jasmis
+aspect-based sentiment analysis,sentimix multilingual aspect based sentiment analysis for restaurant reviews in jasin,Pn. Nor Fadilah Tahar @ Yusoff
+recommendation system,mediskin skin treatment recommendation system using mamdani fuzzy inference and yolov8 for people with eczema acne and rosacea,Ts. Dr. Jamaluddin Bin Haji Jasmis
+deep learning,clinexa smart medical interpretation via deep learning with hierarchical knowledge graph for enhanced medical understanding,Prof. Madya Ts. Dr. Khyrina Airin Fariza Abu Samah
+aspect-based sentiment analysis,a sentiment analysis based body shaming detection system for mixed language and shortform malaysian tiktok comments using bert and contextual filtering,Dr. Khairul Nurmazianna Binti Ismail
+recommendation system,intelligent computing final year project recommendation system,En. Mohammad Bakri Bin Che Haron
+image processing,hybrid lip print analysis for biometric identification using yolov10 and swinunet,Dr. Raihah Binti Aminuddin
+image processing,lip print classification using yolov9seg and swin v2 for partial and full quadrant detection,Dr. Raihah Binti Aminuddin
+image processing,leximath real time handwritten math solver application for dyslexic students using deep learning approach,Dr. Nurbaity Sabri
+machine learning,real time drivers microsleep detection using machine learning,Ts. Dr. Zamri Bin Abu Bakar
+image processing,emotion driven music selection based on facial expression using deep learning,Dr. Nurbaity Sabri
+image processing,melanoma detection system using image processing and machine learning,Zainal Fikri Zamzuri
+big data analytics,multisensor iot system for classroom attention prediction using decision tree algorithm,Dr. Ahmad Firdaus Ahmad Fadzil
+recommendation system,outdoor recreation recommender system using machine learning,Salehah Binti Hamzah
+natural language processing,ai based interview response evaluation system using natural language processing,Pn Azlin Binti Dahlan
+image processing,intraoral dental anatomy detection system from xray images for radiology report generation using vision language model vlm,Dr. Noor Hasimah Binti Ibrahim Teo
+natural language processing,empathybot ai chatbot for bullying awareness and emotion support using natural language processing,Dr. Nurulhuda Zainuddin
+game based learning,interactive nutrition awareness game using rule based and optimization algorithms to increase nutrition knowledge,Encik Mohd Taufik Bin Mishan
+image processing,carambola disease detection using image processing,Sulaiman Mahzan
+image processing,detection of mango leaf disease and treatment suggestion by using image processing,Sulaiman Mahzan
+recommendation system,a hybrid modeling approach for coldstart handling in video game recommendation systems,Pn. Nor Fadilah Binti Tahar @ Yusoff
+recommendation system,rasawarisan a hybrid filtering emotion based recommendation system for malay cultural heritage recipe,Pn. Nor Fadilah Binti Tahar @ Yusoff
+image processing,vehicle plate detection and recognition,Alias Deraman
+game based learning,plant preservation in algriculture through game based learning,Pn Zamlina Abdullah
+image processing,real time eczema disease detection using image processing,Zainal Fikri Zamzuri
+recommendation system,a personalized health aware recipe recommendation system using content based filtering,Encik Mohd Taufik Bin Mishan
+image processing,deep learning based human nail disease detection from image data,Dr. Ahmad Firdaus Ahmad Fadzil
+image processing,a web based skin type detection system using a combination of machine learning and deep learning models for skincare recommendation,Dr Raseeda Hamzah
+image processing,skin undertone detection system,Azlin Dahlan
+deep learning,algebra problem solver system using natural language processing ,Dr Zakiah Noh
+natural language processing,intelliposter an aidriven scientific poster generator using the t5 transformer,Dr. Noor Hasimah Binti Ibrahim Teo
+big data analytics,household electricity consumption forecasting and visualization system using long short term lstm,Nurazian Binti Mior Dahalan
+recommendation system,buddyup a hybrid recommender system for personalized friend and travel buddy matching based on profile and behavior similarity,Ts. Dr. Jamaluddin Bin Haji Jasmis
+image processing,paddy field disease detection using deep learning for control management,Pn Nor Fadilah Tahar @ Yusoff
+recommendation system,smart glam intelligent makeup styling using cnn and expert system,Ts. Dr. Jamaluddin Bin Haji Jasmis
+natural language processing,automatic lecture dialogue generation from educational slides using large languange models llm,Dr. Noor Hasimah Binti Ibrahim Teo
+recommendation system,smart diet monitoring system with ai based meal suggestion for student using machine learning,Encik Mohd Taufik Bin Mishan
+image processing,fish freshness detection system using image processing for quality control,Alias Deraman
+recommendation system,personalized mental health resources recommendation system using content based filtering,Siti Fatimah Binti Mohd Rum
+natural language processing,aspect based sentiment analysis of viewer perspectives on malaysian films through online comments using bert,Dr. Mohamad Faiz Bin Dzulkanine
+natural language processing,sentiment analysis on hiking reviews of nature trails using machine learning techniques,Nor Fadilah Binti Tahar @ Yusoff
+big data analytics,classification of railway station in klang valley based on connectivity features using machine learning,Nor Fadilah Binti Tahar @ Yusoff
+big data analytics,electricity consumption prediction in malaysia using machine learning,Dr. Nurulhuda Binti Zainuddin
+image processing,real time traffic sign recognition in adverse weather conditions with thermal imaging using deep learning,Dr. Raihah Binti Aminuddin
+game based learning,exploring the wonders of suria through a 2d gamification approach,Dr. Siti Feirusz Binti Ahmad Fesol
+optimization,uitm timetable system using particle swarm optimization,Sulaiman Bin Mahzan
+image processing,gunung ledangs plant species recognition system,Nur Nabilah Binti Abu Mangshor
+recommendation system,a personalized exercise recommendation app for people with disabilities using content based filtering techniques,Nor Azida Binti Mohamed Noh
+image processing,real time detection of peninsular malaysia invasive freshwater fish using deep learning,Sulaiman Bin Mahzan
+mobile application,application for finding emergency vehicle breakdown assistance with real time tracking using aastar algorithm,Nor Azida Binti Mohamed Noh
+big data analytics,optimizing government subsidy distribution in malaysia using k means clustering and multiple linear regression,Dr. Mohamad Faiz Bin Dzulkanine
+virtual reality,virtual reality driving simulation for driving test preparation,Dr. Siti Feirusz Binti Ahmad Fesol
+natural language processing,racism sentiment detection and emotions in malay language using transformer approach,Salehah Binti Hamzah
+virtual reality,enhancing programming learning through aipowered vr environments,Ts. Dr. Chew Chiou Sheng
+recommendation system,a personalized campus events recommendation application using content based filtering,Nor Azida Binti Mohamed Noh
+big data analytics,student absence prediction system with clustering integration using naive bayes and agglomerative clustering algorithms,Khairul Nizam Bin Abd Halim
+natural language processing,sentiment analysis of public opinion on disaster management in malaysia using topic embedding and deep learning,Salehah Binti Hamzah
+mobile application,real time group tracking in hiking mobile app using a algorithm,Mohammad Bakri Bin Che Haron
+mobile application,womens safety alert system with real time police dispatch using dijkstras algorithm,Anis Amilah Binti Shari
+big data analytics,traffic accident hotspot prediction in melaka using random forest,Mohd Taufik Bin Mishan
+image processing,mobile application of skin types classification using cnn,Mohd Rahmat Bin Mohd Noordin
+big data analytics,enhancing customer churn prediction in the telecommunications sector through the integration of clustering and classification techniques,Khairul Nizam Bin Abd Halim
+image processing,detecting optimal compost maturity stages for highquality fertilizer using deep learning,Dr. Raihah Binti Aminuddin
+virtual reality,enhancing first aid learning through ai powered virtual reality,Ts. Dr. Chew Chiou Sheng
+natural language processing,fake product review detection for shopee and lazada using machine learning,Nur Nabilah Binti Abu Mangshor
+game based learning,exploring malaysian constitutional monarchy using 2d game based learning approach,Dr. Siti Feirusz Binti Ahmad Fesol
+natural language processing,personalized data visualization survey tools using bert,Dr. Noor Hasimah Binti Ibrahim Teo
+image processing,real time drivers microsleep detection using machine learning,Ts. Dr. Zamri Bin Abu Bakar
+image processing,facial recognition for home security system using deep learning,Dr. Ahmad Firdaus Bin Ahmad Fadzil
+image processing,deep learning based detection and ripeness classification of apples on trees,Dr. Ahmad Firdaus Bin Ahmad Fadzil
+recommendation system,personalized hair product recommendation system based on life style factor using hybrid filtering,Alias Bin Deraman
+image processing,mobile based lost pet finder system using deep learning,Mohd Rahmat Bin Mohd Noordin
+game based learning,mental health quest a game based experience to encourage daily emotional awareness among students using game based learning,Dr. Siti Feirusz Binti Ahmad Fesol
+image processing,real time face shape detection using yolo algorithm for eyewear design suggestions,Hajar Izzati Binti Mohd Ghazalli
+big data analytics,psypredict a life style based mental health risk prediction system for university students using random forest,Dr. Khairul Nurmazianna Binti Ismail
+mobile application,aipowered recipe recommendation system,Mohd Rahmat Bin Mohd Noordin
+image processing,real time stolen vehicle detection using deep learning,Sulaiman Bin Mahzan
+big data analytics,stress level prediction based on occupation and behavioural patterns using random forest,Dr. Khairul Nurmazianna Binti Ismail
+big data analytics,a predictive analytics system for visitor in tourist destinations using machine learning,Dr. Khairul Nurmazianna Binti Ismail
+big data analytics,predicting residential prices in malaysia using machine learning,Anis Amilah Binti Shari
+big data analytics,aipowered football analytics player performance prediction using deep learning and real time match data,Mohd Taufik Bin Mishan
+image processing,virus classification based on transmission electron microscopy images using deep learning,Dr. Nurbaity Binti Sabri
+image processing,facenet based facial recognition for automated attendance system,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+image processing,smart american sign language asl recognition system using ai for real time translation,Zainal Fikri Bin Zamzuri
+image processing,classification and detection of aigenerated and natural image using deep learning,Zainal Fikri Bin Zamzuri
+image processing,cnnbased approach for acute lymphoblastic leukemia detection and classification,Nor Fadilah Binti Tahar @ Yusoff
+big data analytics,dengue outbreak prediction in melaka using machine learning,Nurazian Binti Mior Dahalan
+big data analytics,urban tree carbon stock estimation using machine learning,Ts. Dr. Nor Masri Bin Sahri
+image processing,real time deep learning mobile app for recognizing boycotted products,Nurazian Binti Mior Dahalan
+big data analytics,real estate market sentiment price prediction using machine learning,Dr. Nurulhuda Binti Zainuddin
+natural language processing,myumrah guide an nlp based chatbot for umrah guidance,Dr. Noor Hasimah Binti Ibrahim Teo
+natural language processing,large language model powered llm chatbot for uitm english circular document information retrieval using retrieval augmented generation ,Mohammad Bakri Bin Che Haron
+natural language processing,detection and classification of phishing attempts on instagram using naive bayes and keyword based text features,Nurazian Binti Mior Dahalan
+natural language processing,smart infographic generator for survey data using bert algorithm,Dr. Noor Hasimah Binti Ibrahim Teo
+natural language processing,detection of islamophobia sentiment language and emotion using deep learning,Salehah Binti Hamzah
+image processing,generating music from malay speech emotions recognition using deep learning,Dr. Nurbaity Binti Sabri
+image processing,logo detection of local cosmetics brands in images using yolov5 in deep learning,Dr. Zakiah Binti Noh
+natural language processing,abusive comment detection a sequential hybrid nlp approach using text barcoding and naive bayes,Ts. Dr. Khyrina Airin Fariza Binti Abu Semah
+game based learning,oopquest learning object oriented programming by applying aipowered virtual tutor through nonimmersive vr game,Nor Intan Shafini Binti Nasaruddin
+big data analytics,air quality prediction in malaysia using random forest algorithm,Dr. Nurulhuda Binti Zainuddin
+natural language processing,sentiment analysis on cryptocurrency for price prediction,Dr. Nurulhuda Binti Zainuddin
+image processing,real time mobile application of reckless driving detection and classification using you only look once and long short term memory,Rosniza Binti Roslan
+big data analytics,used car price prediction using linear regression algorithm,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+image processing,automated sinkhole detection system using deep learning and convolutional neural network,Dr Habibah Binti Ismail
+big data analytics,f1 driver performance prediction using machine learning,Mohd Taufik Binti Mishan
+natural language processing,an intelligent pc builder and dynamic price integration with realtime using natural language processing nlp,Ts. Dr. Zamri Bin Abu Bakar
+recommendation system,personalized investment platform recommendation system using content based filtering,Dr. Mohamad Faiz Bin Dzulkanine
+image processing,real time urban tree species identification in street view images using deep learning,Dr. Nurbaity Binti Sabri
+image processing,weather forecasting using yolov8,Zainal Fikri Bin Zamzuri
+image processing,teeth detection and classification of panoramic dental using faster and mask region based convolutional neural network,Rosniza Binti Roslan
+big data analytics,kmodes clustering for career switch recommendation from user skills,Mohammad Bakri Bin Che Haron
+image processing,automated detection diabetic retinopathy in retinal images using deep learning,Hajar Izzati Binti Mohd Ghazalli
+recommendation system,pakej kita personalised recommender for tourism marketplace using a hybrid filtering approach,Dr. Noor Hasimah Binti Ibrahim Teo
+natural language processing,smart tour chatbot based travel assistant with landmark recognition using bert and mobilenet,Dr. Noor Hasimah Binti Ibrahim Teo
+recommendation system,instacook aipowered recipe suggestions featuring ingredient matching and rating feedback,Mohammad Bakri Bin Che Haron
+recommendation system,collaborative filtering product recommendation system for small and medium ecommerce businesses,Anis Amilah Binti Shari
+image processing,integration of image processing and deep learning for real time object detection in foggy weather,Dr. Raseeda Binti Hamzah
+image processing,semantic segmentation of coronary arteries from xray angiograms using deep learning,Dr. Ahmad Firdaus Bin Ahmad Fadzil
+natural language processing,automated identification of malaysian spoken language using cnn,Ts. Dr. Nor Masri Bin Sahri
+natural language processing,sejahterabot a chatbot for healthcare services to automating klinik nursejahteras front desk with bert,Dr. Noor Hasimah Binti Ibrahim Teo
+natural language processing,resume builder with analysis and job recommendation using natural language processing,Nor Fadilah Binti Tahar @ Yusoff
+recommendation system,recommender system for malay food products using content based filtering,Salehah Hamzah
+natural language processing,aspect based sentiment analysis of mass rapid transit in malaysia using bert and visualization techniques,Dr. Mohamad Faiz Bin Dzulkanine
+recommendation system,smartphone recommendation system using aspect based sentiment analysis,Dr. Mohamad Faiz Bin Dzulkanine
+mobile application,guide and lcoation service finder for traditional malay massage,Fadilah Ezlina Shahbudin
+image processing,ifish check a two stage deep learning based mobile system for fish freshness classification using yolov8n and tlmobilenetv2 with cnn,Dr. Raseeda Hamzah
+natural language processing,generating structured medical records from doctorpatient speech in telemedicine system using bert and gpt,Dr. Noor Hasimah Ibrahim Teo
+recommendation system,find me volunteer a personalized volunteer program web based recommendation system using hybrid filtering,Siti Fatimah Mohd Rum
+deep learning,classifying parsed legal documents using a voting based ensemble of naive bayes and support vector machine with hierarchical knowledge graph visualization,Dr. Khyrina Airin Fariza Abu Samah
+image processing,web based magnetic resonance imaging of brain tumor classification application using enhanced squeeze and excitation residual network and support vector machine,Rosniza Roslan
+recommendation system,manga comic personalized webbased recommendation system using hybrid filtering technique,Siti Fatimah Mohd Rum
+image processing,coffee leaf disease detection using convolutional neural network with recommendation,Sulaiman Mahzan
+image processing,snack inspector ingredient detection using image processing,Dr. Siti Feirusz Ahmad Fesol
+mobile application,gamified goal setting a personalized mobile app for personal achievement,Fadilah Ezlina Shahbudin
+image processing,real time fire forest detection and classification using you only look once and faster regioncumulative neural network,Rosniza Roslan
+image processing,oral health issues detection system using yolov9,Hajar Izzati Mohd Ghazalli
+natural language processing,business document type classification system using natural language processing,Mohd Taufik Mishan
+image processing,real time semantic segmentation for flood detection and monitoring using deep labv3 with integration of resnet backbone mobile application,Rosniza Roslan
+mobile application,a mobile application for stuttering identification among students using convolutional neural network,Zamlina Abdullah
+natural language processing,aspect based sentiment analysis of cosmetic product a tiktok based study with a recommendation system using bert,Khairul Nurmazianna
+machine learning,personalized job assistant analyzing skill gaps realtimes job and certificate suggestions in computer science using nlp and machine learning approaches,Fadhlina Izzah Saman
+mobile application,pricespy a mobile application for laptop price estimation based on specifications using xgboost algorithm,Mohd Rahmat Mohd Noordin
+natural language processing,twitter based sentiment analysis of malaysias banking institution using stacked bilstm network through visualization,Mohd Taufik Mishan
+virtual reality,immersive virtual reality in learning traditional archery,Nor Intan Shafini Nasaruddin
+mobile application,a mobile surplus food marketplace with geofencing and discount sales for sustainable waste reduction,Fadilah Ezlina Shahbudin
+image processing,web based application of hybrid mobilenetv3 and xgboost approach for intelligent compostable waste image classification,Rosniza Roslan
+natural language processing,sentiment analysis of halalcertified products review from nonmuslim consumers using support vector machine,Salehah Hamzah
+image processing,calorie tracker mobile application using yolov8,Mohd Taufik Mishan
+image processing,real time classification of parcel damage status using deep learning,Dr. Raseeda Hamzah
+augmented reality,enhance learning of the planetary and solar system through augmented reality,Azlin Dahlan
+natural language processing,aspect based sentiment analysis of employee satisfaction and company recommendation in malaysias it industry based on glassdoor reviews,Dr. Khyrina Airin Fariza Abu Samah
+image processing,image based data for road surface roughness classification using cnn algorithm,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+image processing,snake species identification using yolov8 for mobilebased applications,Azlin Dahlan
+image processing,realtime mobile application of road damage detection and classification using mobilenetv3 and mobilevit for traffic safety,Rosniza Roslan
+recommendation system,personalized food recommendation system using content based and support vector machine,Dr. Jamaluddin Jasmis
+big data analytics,daily lrt ridership forecasting in kuala lumpur using random forest algorithm,Anis Amilah Shaari
+image processing,revolutionizing weed detection classification and analysis using yolov11 for precision agriculture,Dr. Nurbaity Sabri
+deep learning,smart parking system with space detection using deep learning in a mobile application,Anis Amilah Shaari
+image processing,artificial intelligent system to detect the counterfeit sport brand item using convolutional neural networks cnn algotithm,Ts. Dr. Zamri Bin Abu Bakar
+image processing,real time fatigue detection in online classes using yolov8,Nurnabilah Abu Mangshor
+natural language processing,sentiment analysis on patient reviews to assess drug effectiveness using machine learning technique,Dr. Nurulhuda Zainuddin
+natural language processing,aspect based sentiment analysis on courier service in southern peninsular malaysia from google review using bert,Mohd Taufik Mishan
+big data analytics,clustering analysis of academic performance and happiness level of students using agglomerative algorithm,Khairul Nizam Abd Halim
+recommendation system,outdoor footwear recommender system,Salehah Hamzah
+recommendation system,personalized medicine recommender system based on support vector machine pmrs,Alias Deraman
+natural language processing,aspect based sentiment analysis of customer preferences in malaysian convenience stores,Dr. Mohamad Faiz Bin Dzulkanine
+image processing,real time system for enhanced grape leaf multidisease detection using deep learning,Dr. Nurbaity Sabri
+big data analytics,prediction of weekly waste using machine learning,Nor Fadilah Tahar
+image processing,realtime customized vehicle registration plate detection using yolov8,Dr. Nurbaity Sabri
+recommendation system,training based course recommendation system using content based filtering,Salehah Hamzah
+recommendation system,predivcar a smart recommender car purchase in malaysia,Ts. Dr. Nor Masri Sahri
+image processing,automated blood type identification through fingerprint analysis with convolutional neural network,Sulaiman Mahzan
+big data analytics,scholarschip eligibility prediction using support vector machine and decision tree with insights visualization,Ts. Dr. Khyrina Airin Fariza Abu Samah
+recommendation system,iteachu aidriven tutor matching with geolocation and personalized analysis,Mohd Rahmat Mohd Noordin
+natural language processing,hybrid machine learning models for aspect based sentiment analysis on mooc quora reviews for elearning personalization,Dr. Khyrina Airin Fariza Abu Samah
+image processing,feline dermaaid cat skin conditions detection system through convolutional neural network,Dr. Ahmad Firdaus Ahmad Fadzil
+natural language processing,sentiment analysis for batik malaysia using support vector machine,Salehah Hamzah
+natural language processing,texttoimage interior design generator with generative ai assistance leveraging stable diffusion and natural language processing,Dr. Noor Hasimah Ibrahim Teo
+image processing,invoice recognition and processing system for small businesses,Nurnabilah Abu Mangshor
+image processing,intelligence lowcost cctv surveillance for detecting unauthorized access for nonresident uitm students using yolov8 algorithm,Khairul Nurmazianna
+natural language processing,aspect based sentiment analysis of over the counter medications in online health platforms using bert variant,Mohammad Bakri Che Haron
+recommendation system,evguide a personalized web based electric car recommendation system using hybrid filtering,Siti Fatimah Mohd Rum
+recommendation system,mental healh video recommendation using fine tuned mental bert based on tiktok videos and comments,Mohammad Bakri Che Haron
+natural language processing,floor plan ai a generative ai approach to architectural floor plan generation using t5 gat clip and diffusion models,Dr. Noor Hasimah Ibrahim Teo
+image processing,paddy disease detection through leaf using convolution neural network,Dr. Zakiah Noh
+natural language processing,generative ai for exterior house design using stable diffusion,Dr. Noor Hasimah Ibrahim Teo
+image processing,muslimah core trainer posture detection using convolutional neural network,Dr. Nurbaity Sabri
+recommendation system,vfit sport recommendation app based on heart rate detection using hrr based rule classification,Khairul Nurmazianna
+natural language processing,quranic verse identification from quranic audiio recitations using long shortt erm memory lstm,Dr. Noor Hasimah Ibrahim Teo
+image processing,hanzisnap common word in mandarin recognition for newbies learning mandarin,Hajar Izzati Mohd Ghazalli
+game based learning,studymaster gamified study planner app for students,Fadilah Ezlina Shahbudin
+game based learning,mathematical ar powered gamified learning experience enhancing understanding of trigonometry,Nor Azida Mohammad Noh/Dr Yuzaimi Yunus
+image processing,invafish sentinel detection of invasive freshwater fish using deep learning,Sulaiman Mahzan
+image processing,oil palm fruit ripeness detection using yolo11,Hajar Izzati Mohd Ghazalli
+natural language processing,sentiment analysis on security concerns in mobile operating systems os through online discussion using support vector machine svm,Dr. Nurulhuda Zainuddin
+image processing,body mass index classification from handwriting for forensic profiling using yolov10,Dr. Raihah Aminuddin
+big data analytics,comparative analysis of academic performance and applied technical skills among computer science students using agglomerative clustering,Khairul Nizam Abd Halim
+big data analytics,comparative analysis of student academic and soft skills using agglomerative clustering,Khairul Nizam Abd Halim
+image processing,bread dietary restriction using image processing,Zainal Fikri Zamzuri
+image processing,smart expiry automated product date recognition and reminder using deep learning,Dr. Ahmad Firdaus Ahmad Fadzil
+image processing,hybrid framework integrating modified yolov8 and gemm for heatmap based indoor thermal comfort monitoring system,Dr. Raihah Aminuddin
+image processing,gender identification based on lip print using swin transformer,Dr. Raihah Aminuddin
+image processing,real time emotion classification in autistic children using deep learning for therapy assistance,Dr. Raseeda Hamzah
+natural language processing,classification and visualization of crime news against vulnerable group using support vector machine,Dr. Nurulhuda Zainuddin
+recommendation system,aspect based sentiment analysis and similar item recommendations for local hijab using bert,Mohammad Bakri Che Haron
+image processing,ai inspect pcb automated defect detection in printed circuit board using deep learning,Nurnabilah Abu Mangshor
+natural language processing,aspect based sentiment analysis on user reviews of hotel booking application using support vector machine,Nurazian Mior Dahlan
+recommendation system,hybrid recommender system for ecofriendly household products,Salehah Hamzah
+image processing,soil type classification using deep learning,Dr. Nurbaity Sabri
+recommendation system,collaborative with serendipity recommender system for women products,Salehah Hamzah
+image processing,precision chili ripeness detection system using deep learning,Dr. Nurbaity Sabri
+recommendation system,intelligent cat food recommendation system using sentiment analysis and tf idf,Dr. Mohamad Faiz Bin Dzulkanine
+image processing,real time mobile application for oil palm fresh fruit bunch ripeness detection and classification via hybrid mobilenetv3 and rulebased model,Rosniza Roslan
+image processing,tridermatosis a skin disease detection system for eczema psoriasis and scabies using deep learning,Dr. Ahmad Firdaus Ahmad Fadzil
+natural language processing,aspect based sentiment analysis on gig economy platform services using support vector machine,Nurazian Mior Dahlan
+mobile application,student attendance system using geofencing and time,Khairul Nurmazianna
+natural language processing,cyberbullying detection from facebook and x using naive bayes technique,Dr. Jamaluddin Jasmis
+natural language processing,sentiment analysis on socioceconomic impacts from social media platforms,Dr. Nurulhuda Zainuddin
+augmented reality,AR-Based Interactive Human Anatomy Learning Application,Pn. Azlin Binti Dahlan
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis of E-Commerce Product Reviews using BERT,Pn. Nurazian Binti Mior Dahalan
+optimization,Genetic Algorithm for Faculty Class Timetable Scheduling Optimization,Pn. Nurnabilah Binti Abu Mangshor
+virtual reality,VR-Based Immersive Fire Safety Training Simulation for Workplace Environments,Dr. Siti Feirusz Binti Ahmad Fesol
+machine learning,Predictive Analytics for Student Academic Performance and Dropout Detection,Miss Fadhlina Izzah Binti Saman
+deep learning,Automated Plant Disease Detection using Convolutional Neural Networks (CNN),Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+game based learning,Gamified Mobile Application for Learning Basic Programming Concepts (Python),Pn. Zamlina Binti Abdullah
+mobile application,Cross-Platform Mobile Application for Campus Mental Health Support and Booking,Dr. Khairul Nurmazianna Binti Ismail
+mobile application,Smart Community Recycling Rewards System Mobile Application,Pn. Anis Amilah Binti Shari
+game based learning,A 2D Role-Playing Game (RPG) for Teaching Financial Literacy to Teenagers,Miss Nor Intan Shafini Binti Nasaruddin
+deep learning,Real-Time Automated License Plate Recognition (ALPR) using YOLOv8,Pn. Anis Amilah Binti Shari
+machine learning,Machine Learning-Based Credit Scoring and Loan Default Risk Assessment,"
+Dr. Khairul Nurmazianna Binti Ismail"
+virtual reality,Virtual Reality Exposure Therapy (VRET) Simulation for Acrophobia (Fear of Heights),Ts. Dr. Chew Chiou Sheng
+optimization,Vehicle Routing Problem Optimization for E-Commerce Logistics using Ant Colony Optimization,En. Sulaiman Bin Mahzan
+aspect-based sentiment analysis,ABSA on Social Media Data for Evaluating Public Transport Service Satisfaction,Pn. Nurazian Binti Mior Dahalan
+augmented reality,Mobile Augmented Reality for Heritage Tourism in Malacca,Pn. Azlin Binti Dahlan
+augmented reality,AR-Enhanced Maintenance and Troubleshooting Guide for Desktop PC Hardware,Miss Fadilah Ezlina Binti Shahbudin
+aspect-based sentiment analysis,Customer Review Analytics for Food Delivery Apps using Fine-Grained Sentiment Analysis,Pn. Nor Fadilah Tahar @ Yusoff 
+optimization,Cloud Computing Resource Allocation Optimization using Particle Swarm Optimization (PSO),En. Sulaiman Bin Mahzan
+virtual reality,Immersive Virtual Reality Campus Tour Application for Prospective Students,Miss Nor Intan Shafini Binti Nasaruddin
+machine learning,House Price Prediction Model using Linear Regression and Gradient Boosting,Pn. Nor Fadilah Tahar @ Yusoff 
+deep learning,Deep Learning-Based Automated Chest X-Ray Abnormality Classification,Dr. Khairul Nurmazianna Binti Ismail 
+game based learning,Game-Based Learning Platform for Enhancing Historical Knowledge among Students,En. Mohd Taufik Bin Mishan
+mobile application,Location-Based Car Breakdown Assistance and Towing Services Mobile App,En. Mohammad Bakri Bin Che Haron
+mobile application,Mobile-Based Food Waste Management and Donation Redistribution Platform,Pn. Nor Azida Binti Mohamed Noh
+game based learning,An Educational Puzzle Game for Mental Mathematics Skill Improvement,En. Mohd Taufik Bin Mishan
+deep learning,LSTM-Based Stock Price Trend Prediction and Financial Market Analysis,Dr. Zakiah Binti Noh
+machine learning,Crop Yield Prediction and Soil Quality Analysis using Machine Learning,Ts. Dr. Zamri Bin Abu Bakar
+virtual reality,VR-Based Driving Simulator for Defensive Driving Education,Pn. Nurnabilah Binti Abu Mangshor
+optimization,Energy Consumption Optimization in Smart Homes using IoT and Machine Learning,Dr. Siti Feirusz Binti Ahmad Fesol
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis on Hotel Reviews using Deep Learning Approaches,Dr. Khairul Nurmazianna Binti Ismail
+augmented reality,Augmented Reality Interior Design and Furniture Placement Mobile Application,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,Interactive AR Storybook for Early Childhood Education using Marker-Based Tracking,Miss Fadilah Ezlina Binti Shahbudin
+aspect-based sentiment analysis,ABSA on Airline Customer Tweets for Service Quality Improvement,Pn. Nor Fadilah Tahar @ Yusoff
+optimization,Warehouse Inventory Layout Optimization using Metaheuristic Algorithms,Pn. Nurnabilah Binti Abu Mangshor
+virtual reality,Virtual Reality Museum Exhibition for Preserving Malaysian Cultural Artifacts,Miss Nor Intan Shafini Binti Nasaruddin
+machine learning,Anomalous Network Traffic Detection for Cyber Security using Unsupervised ML,Ts. Dr. Zamri Bin Abu Bakar 
+deep learning,Deep Learning Approach for Sign Language Translation System using Computer Vision,Pn. Anis Amilah Binti Shari
+game based learning,Gamification in Cybersecurity Awareness: A Web-Based Serious Game Approach,Miss Nor Intan Shafini Binti Nasaruddin
+mobile application,IoT-Integrated Mobile Application for Smart Agriculture Monitoring,Pn. Anis Amilah Binti Shari
+mobile application,Mobile Application for Blood Donation Drive Management and Donor Tracking,En. Mohd Rahmat Bin Mohd Noordin
+game based learning,Interactive 3D Game for Environmental Awareness and Waste Recycling Education,Pn. Zamlina Binti Abdullah
+deep learning,Real-Time Drowsiness Detection System for Drivers using CNN and Facial Landmarks,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+machine learning,Customer Churn Prediction for Telecom Industry using Random Forest,Miss Fadhlina Izzah Binti Saman
+virtual reality,VR Immersive Laboratory Experiment Simulator for Chemistry Students,Miss Nor Intan Shafini Binti Nasaruddin
+optimization,Dynamic Traffic Light Timing Optimization using Reinforcement Learning,Dr. Habibah Binti Ismail
+aspect-based sentiment analysis,Movie Review Feature Extraction and Sentiment Classification using ABSA,Ts. Dr. Nor Masri Bin Sahri
+augmented reality,AR Navigation Assistant for Indoor Shopping Malls,Dr. Khairul Nurmazianna Binti Ismail
+augmented reality,Augmented Reality Automotive Repair and Component Identification System,Dr. Khairul Nurmazianna Binti Ismail
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis of Smartphone Reviews on Tech Forums,Ts. Dr. Nor Masri Bin Sahri
+optimization,Solid Waste Collection Route Optimization using GIS and Genetic Algorithm,Dr. Habibah Binti Ismail
+virtual reality,VR-Based Driving Simulator for Defensive Driving Education,Miss Nor Intan Shafini Binti Nasaruddin
+machine learning,SMS Spam and Phishing Detection System using Support Vector Machines (SVM),Miss Fadhlina Izzah Binti Saman
+deep learning,Deep Learning-Based Human Activity Recognition using Smartphone Sensors,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+game based learning,Game-Based Learning Application for Basic Japanese/Korean Language Vocabulary,Pn. Zamlina Binti Abdullah
+mobile application,Smart Parking Space Finder Mobile App using Real-Time Crowdsourcing,En. Mohd Rahmat Bin Mohd Noordin
+mobile application,Mobile-Based Local Tourism Guide and Personalized Itinerary Planner,Pn. Nor Azida Binti Mohamed Noh
+game based learning,A Gamified Web Platform for Enhancing Chemistry Periodic Table Memorization,Pn. Zamlina Binti Abdullah
+machine learning,Machine Learning Approach for Diabetes Risk Prediction using Clinical Data,Miss Fadhlina Izzah Binti Saman
+virtual reality,VR Rehabilitation System for Post-Stroke Upper Limb Motor Skill Recovery,Miss Nor Intan Shafini Binti Nasaruddin
+optimization,Portfolio Optimization for Stock Market Investment using Mean-Variance Model,Dr. Habibah Binti Ismail
+aspect-based sentiment analysis,ABSA for Telecommunication Service Provider Reviews in Malaysia,Ts. Dr. Nor Masri Bin Sahri
+augmented reality,AR-Based Dental Anatomy Learning Simulation for Medical Students,Dr. Khairul Nurmazianna Binti Ismail
+augmented reality,Web-Based AR for E-Commerce Virtual Try-On (Spectacles and Jewelry),Dr. Khairul Nurmazianna Binti Ismail
+aspect-based sentiment analysis,Evaluating E-Wallet App Performance through Aspect-Based Sentiment Analysis,Ts. Dr. Nor Masri Bin Sahri
+optimization,Supply Chain Network Design Optimization for Manufacturing Industry,Dr. Habibah Binti Ismail
+virtual reality,Immersive VR Training for High-Voltage Substation Maintenance Safety,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,Heart Disease Diagnostic Prediction System using Ensemble Learning Techniques,Miss Fadhlina Izzah Binti Saman
+deep learning,Deep Learning Approach for Image Super-Resolution in Medical Imaging,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Automated Brain Tumor Segmentation from MRI Images using U-Net,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+game based learning,Serious Game for Teaching Traffic Rules and Road Safety to Children,Pn. Zamlina Binti Abdullah
+mobile application,Campus Carpooling and Ride-Sharing Mobile Application for University Students,Pn. Nor Azida Binti Mohamed Noh
+mobile application,Mobile Application for Freelance Gig Workers with Localized Matching,En. Mohd Rahmat Bin Mohd Noordin
+mobile application,Smart Home Energy Monitoring and Control Mobile Application via IoT,Miss Fadilah Ezlina Binti Shahbudin
+mobile application,Mobile Medicine Reminders and Prescription Management App for Elderly,Pn. Zamlina Binti Abdullah
+mobile application,Mobile Application for Lost and Found Item Tracking within University Campus,Pn. Nor Azida Binti Mohamed Noh
+mobile application,Smart Water Consumption Tracking and Leakage Alert Mobile Application,Miss Fadilah Ezlina Binti Shahbudin
+mobile application,Mobile-Based Student Attendance Management System using Geofencing,Pn. Zamlina Binti Abdullah
+mobile application,Mobile Application for Local Food Truck Location and Order Tracking,Dr. Khairul Nurmazianna Binti Ismail
+mobile application,Smart Gym Workout Tracker and Equipment Reservation Mobile Application,Pn. Nor Azida Binti Mohamed Noh
+mobile application,Mobile Application for Peer-to-Peer Textbook Rental and Marketplace,Dr. Khairul Nurmazianna Binti Ismail
+mobile application,Location-Based Emergency Alert and Panic Button Mobile Application,Pn. Anis Amilah Binti Shari
+mobile application,Mobile-Based Interactive Virtual Art Gallery and Exhibition Platform,En. Mohd Rahmat Bin Mohd Noordin
+mobile application,Smart Wardrobe Management and Daily Outfit Recommendation Mobile App,Dr. Khairul Nurmazianna Binti Ismail
+mobile application,Mobile Application for Neighborhood Security Collaboration and Crime Reporting,Pn. Anis Amilah Binti Shari
+mobile application,Mobile-Based Personalized Language Learning Diary and Progress Tracker,En. Mohammad Bakri Bin Che Haron
+mobile application,Smart Grocery Budget Planner and Expiry Date Tracking Mobile Application,Pn. Nor Azida Binti Mohamed Noh
+mobile application,Mobile Application for Pet Adoption Matching and Veterinary Appointment Booking,Miss Fadilah Ezlina Binti Shahbudin
+mobile application,Mobile-Based Event Ticketing and Seat Selection Management System,Pn. Zamlina Binti Abdullah
+mobile application,Smart Indoor Navigation Mobile App for Large Hospitals and Medical Centers,Pn. Anis Amilah Binti Shari
+mobile application,Mobile Application for Collaborative Travel Expense Splitting and Management,Miss Fadilah Ezlina Binti Shahbudin
+mobile application,Mobile-Based Fitness Challenge and Community Engagement Platform,Pn. Anis Amilah Binti Shari
+mobile application,Smart Asset Tracking Mobile Application for Corporate Office Environments,Pn. Nor Azida Binti Mohamed Noh
+mobile application,Mobile Application for Interactive Museum Guided Audio Tours,Dr. Khairul Nurmazianna Binti Ismail
+mobile application,Mobile-Based Skill Sharing and Micro-Learning Community Platform,Miss Fadilah Ezlina Binti Shahbudin
+mobile application,Smart Maintenance Management and Ticketing System Mobile App for Condominiums,En. Mohammad Bakri Bin Che Haron
+mobile application,Mobile Application for Personalized Freelance Portfolio Management,Pn. Anis Amilah Binti Shari
+mobile application,Mobile-Based Real-Time Public Bus Schedule Tracker and Delay Predictor,Pn. Zamlina Binti Abdullah
+mobile application,Smart Student Portfolio and Co-Curricular Achievement Tracking Mobile App,Miss Fadilah Ezlina Binti Shahbudin
+mobile application,Mobile Application for Eco-Friendly Route Planning and Carbon Footprint Analytics,Dr. Khairul Nurmazianna Binti Ismail
+mobile application,Mobile-Based Virtual Queue Management System for Clinic Appointments,En. Mohammad Bakri Bin Che Haron
+mobile application,Smart Child Safety and Real-Time Location Tracker Mobile Application,En. Mohd Rahmat Bin Mohd Noordin
+mobile application,Mobile Application for Local Artisan Products E-Commerce Marketplace,Pn. Nor Azida Binti Mohamed Noh
+mobile application,Mobile-Based Homework Helper and Peer Tutoring Matchmaker Platform,Miss Fadilah Ezlina Binti Shahbudin
+mobile application,Smart Remote Health Monitoring Mobile Application for Chronic Disease Patients,Pn. Nor Azida Binti Mohamed Noh
+mobile application,Mobile Application for Collaborative Micro-Task Crowdsourcing for NGOs,En. Mohammad Bakri Bin Che Haron
+mobile application,Mobile-Based Digital Logbook for University Internship Tracking,Pn. Zamlina Binti Abdullah
+mobile application,Smart Plant Watering and Care Assistant Mobile Application with IoT Sensors,Miss Fadilah Ezlina Binti Shahbudin
+mobile application,Mobile Application for Personalized Financial Budgeting and Expense Analysis,Miss Fadilah Ezlina Binti Shahbudin
+mobile application,Mobile-Based Ticket Booking and Management System for Intercity Express Buses,En. Mohd Rahmat Bin Mohd Noordin
+mobile application,Smart Elderly Fall Detection and Emergency Notification Mobile Application,Pn. Nor Azida Binti Mohamed Noh
+mobile application,Mobile Application for Local Farmers Market Direct Consumer Sales Platform,Pn. Anis Amilah Binti Shari
+mobile application,Mobile-Based Interactive Learning Platform for Driving License Theory Tests,En. Mohd Rahmat Bin Mohd Noordin
+game based learning,Game-Based Learning Mobile App for First Aid Emergency Protocols,En. Mohd Taufik Bin Mishan
+game based learning,A Gamified Strategy Game for Teaching Basic Economic Concepts,Miss Nor Intan Shafini Binti Nasaruddin
+game based learning,3D Educational Game for Human Anatomy Exploration for Secondary Schools,Miss Fadilah Ezlina Binti Shahbudin
+game based learning,Gamified Web Application for SQL Database Query Learning,En. Mohd Taufik Bin Mishan
+game based learning,A Mobile RPG Game for Teaching Basic Nutrition and Healthy Diet Habits,Pn. Nor Azida Binti Mohamed Noh
+game based learning,Game-Based Learning Platform for Physics Mechanics Concepts (Force and Motion),Miss Fadilah Ezlina Binti Shahbudin
+game based learning,A Gamified Approach to Learning Soft Skills and Workplace Communication,Dr. Siti Feirusz Binti Ahmad Fesol
+game based learning,Serious Game for Fire Disaster Evacuation and Preparedness Training,Miss Nor Intan Shafini Binti Nasaruddin
+game based learning,A Gamified Mobile Application for Learning Sign Language Basics,Dr. Khairul Nurmazianna Binti Ismail
+game based learning,Game-Based Learning Application for Traditional Malaysian Folklore and Culture,Pn. Zamlina Binti Abdullah
+game based learning,A Puzzle Game for Teaching Cyberbullying Awareness and Netiquette,Miss Fadilah Ezlina Binti Shahbudin
+game based learning,Gamified Platform for Vocabulary Building in English as a Second Language (ESL),Pn. Nor Azida Binti Mohamed Noh
+game based learning,Game-Based Mobile App for Agriculture and Crop Management Awareness,En. Mohd Taufik Bin Mishan
+game based learning,A 3D Simulation Game for Learning Basic Electrical Circuit Connections,Dr. Khairul Nurmazianna Binti Ismail
+game based learning,Gamified Web Platform for Teaching Software Engineering Project Management,En. Mohd Taufik Bin Mishan
+game based learning,Game-Based Learning for Promoting Mental Health Awareness and Resilience,Pn. Nor Azida Binti Mohamed Noh
+game based learning,A Gamified Mobile Application for Geography and World Map Mastery,Dr. Siti Feirusz Binti Ahmad Fesol
+game based learning,Serious Game for Water Conservation Awareness and Smart Water Management,Dr. Siti Feirusz Binti Ahmad Fesol
+game based learning,Game-Based Learning for Enhancing Computational Thinking Skills in Children,Miss Nor Intan Shafini Binti Nasaruddin
+game based learning,A Gamified Interactive Story for Anti-Drug and Substance Abuse Education,Dr. Khairul Nurmazianna Binti Ismail
+game based learning,Game-Based Platform for Learning Marine Biology and Ocean Conservation,En. Mohd Taufik Bin Mishan
+game based learning,A Gamified Web Tool for Mastering Network Subnetting Concepts,Miss Fadilah Ezlina Binti Shahbudin
+game based learning,Serious Game for Promoting Wildlife Conservation and Endangered Species Awareness,Miss Nor Intan Shafini Binti Nasaruddin
+game based learning,Game-Based Mobile Application for Learning Astronomy and Space Science,Pn. Nor Azida Binti Mohamed Noh
+game based learning,A Gamified Typing Game for Enhancing Keyboard Proficiency and Speed,Miss Nor Intan Shafini Binti Nasaruddin
+game based learning,Game-Based Learning System for Introduction to Artificial Intelligence Concepts,Dr. Siti Feirusz Binti Ahmad Fesol
+game based learning,A Gamified Mobile App for Teaching Dental Hygiene and Oral Health to Kids,Miss Fadilah Ezlina Binti Shahbudin
+game based learning,Serious Game for Corporate Ethics and Compliance Training Orientation,Pn. Zamlina Binti Abdullah
+game based learning,Game-Based Learning Platform for Renewable Energy and Sustainability Concepts,En. Mohd Taufik Bin Mishan
+game based learning,A 2D Adventure Game for Teaching Basic Cryptography and Data Security,Pn. Zamlina Binti Abdullah
+game based learning,Gamified Mobile App for Learning Vedic Mathematics Techniques,Miss Nor Intan Shafini Binti Nasaruddin
+game based learning,Game-Based Learning for Promoting Disaster Risk Reduction (Floods/Landslides),Miss Fadilah Ezlina Binti Shahbudin
+game based learning,A Gamified Platform for Learning Architectural Design History,Pn. Zamlina Binti Abdullah
+game based learning,Serious Game for Training Retail Staff in Customer Service Excellence,Miss Nor Intan Shafini Binti Nasaruddin
+game based learning,Game-Based Mobile App for Learning Genetics and DNA Structure Concepts,Dr. Siti Feirusz Binti Ahmad Fesol
+game based learning,A Gamified Web System for Improving Analytical and Logic Reasoning Skills,Dr. Siti Feirusz Binti Ahmad Fesol
+game based learning,Game-Based Learning for Preserving Endangered Indigenous Languages,En. Mohd Taufik Bin Mishan
+game based learning,A Gamified Approach to Teaching Basic Accounting and Bookkeeping Skills,Pn. Nor Azida Binti Mohamed Noh
+game based learning,Serious Game for Promoting Civic Awareness and Democratic Systems Education,Miss Nor Intan Shafini Binti Nasaruddin
+game based learning,Game-Based Mobile Application for Engineering Drawing and Blueprint Reading,Miss Fadilah Ezlina Binti Shahbudin
+game based learning,A Gamified Interactive Platform for Tax Education and Awareness for Youth,En. Mohd Taufik Bin Mishan
+deep learning,Real-Time Pedestrian Detection System for Autonomous Vehicles using YOLO,Dr. Zakiah Binti Noh
+deep learning,Generative Adversarial Networks (GAN) for Synthetic Data Augmentation in Healthcare,Dr. Zakiah Binti Noh
+deep learning,Deep Learning-Based Automated Essay Scoring System using Transformers,Dr. Zakiah Binti Noh
+deep learning,Speech Emotion Recognition System using Deep Convolutional Neural Networks,Pn. Anis Amilah Binti Shari
+deep learning,Real-Time Fruit Ripeness Classification and Sorting using MobileNet,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,Deep Learning-Based Wildfire Smoke Detection from Surveillance Cameras,Pn. Anis Amilah Binti Shari
+deep learning,Text-to-Speech Synthesis System for Local Languages using Deep Learning,Pn. Anis Amilah Binti Shari
+deep learning,Automated Retinal Disease Detection from OCT Images using Deep CNNs,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Deep Learning Approach for Real-Time Face Mask and Fever Detection,Dr. Zakiah Binti Noh
+deep learning,Deep Learning-Based Intrusion Detection System (IDS) for IoT Networks,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Language Translation System for Indigenous Languages using Seq2Seq Models,Pn. Anis Amilah Binti Shari
+deep learning,Deep Learning-Based Real-Time Object Detection for Visually Impaired Assistance,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Automated Skin Lesion Classification using Deep Residual Networks (ResNet),Dr. Khairul Nurmazianna Binti Ismail
+deep learning,Video Anomaly Detection for Bank ATM Surveillance Cameras using Deep Learning,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,Deep Learning for Chatbot Conversation Flow and Intent Recognition,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,Real-Time Weapon and Threat Detection in Public Spaces using Deep Learning,Dr. Zakiah Binti Noh
+deep learning,Deep Learning-Based Weather Forecasting and Extreme Climate Event Prediction,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Automated Attendance System using Deep Learning Facial Recognition,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,Deep Learning Approach for Deepfake Video Detection and Authentication,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Real-Time Crowd Density Estimation and Management System using CNNs,Dr. Zakiah Binti Noh
+deep learning,Deep Learning-Based Machine Translation for Technical Engineering Documents,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Automated Dental Caries Detection from Bitewing Radiographs using CNNs,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,Deep Learning for Sound Event Detection in Smart Home Security Systems,Pn. Anis Amilah Binti Shari
+deep learning,Real-Time Pothole and Road Damage Detection System using Deep Learning,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Deep Learning Approach for Automated Document Summarization,Dr. Zakiah Binti Noh
+deep learning,Real-Time Social Distancing and Crowd Monitoring System using Computer Vision,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Deep Learning-Based Underwater Object Classification for Marine Research,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,Automated Classification of Plant Species using Leaf Image Deep Learning,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Deep Learning for Real-Time Currency Note Identification for the Blind,Dr. Zakiah Binti Noh
+deep learning,Automated Structural Crack Detection in Concrete Bridges using Deep Learning,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Deep Learning Approach for Personalized Music Recommendation Generation,Pn. Anis Amilah Binti Shari
+deep learning,Automated Traffic Flow Prediction in Smart Cities using Spatio-Temporal DL,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,Deep Learning-Based Automatic Subtitle Generation for Educational Videos,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Real-Time QR Code and Barcode Distortion Correction using Deep Learning,Dr. Zakiah Binti Noh
+deep learning,Automated Classification of Sleep Stages from EEG Signals using Deep Learning,Dr. Zakiah Binti Noh
+deep learning,Deep Learning-Based Real-Time Gesture Control Interface for Smart TVs,Prof. Madya Ts. Dr. Khyrina Airin Fariza Binti Abu Samah
+deep learning,Automated Inspection of Manufacturing Defects in Solar Panels using CNNs,Pn. Anis Amilah Binti Shari
+deep learning,Deep Learning for Real-Time Handwriting Recognition and Digitization,Dr. Zakiah Binti Noh
+deep learning,Automated Detection of Deforestation and Land Cover Change using Satellite Imagery,Dr. Khairul Nurmazianna Binti Ismail
+deep learning,Deep Learning Approach for Real-Time Defect Detection in Textile Production,Pn. Anis Amilah Binti Shari
+deep learning,Deep Learning-Based Fake Logo and Counterfeit Product Detection System,Dr. Zakiah Binti Noh
+machine learning,Automated Talent Acquisition Resume Screening and Classification using ML,Miss Fadhlina Izzah Binti Saman
+machine learning,Machine Learning-Based Predictive Maintenance for Manufacturing Equipment,Ts. Dr. Zamri Bin Abu Bakar
+machine learning,E-Commerce Product Recommendation System using Collaborative Filtering,Miss Fadhlina Izzah Binti Saman
+machine learning,Fake News Detection on Social Media Platforms using Machine Learning,Miss Fadhlina Izzah Binti Saman
+machine learning,Air Quality Index (AQI) Forecasting using Time-Series ML Regression,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,Loan Eligibility Automated Assessment System for Microfinance Institutions,Ts. Dr. Zamri Bin Abu Bakar
+machine learning,Machine Learning for Electrical Load Forecasting in Smart Power Grids,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,Real Estate Rental Price Prediction using Multi-Source Data Features,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,Machine Learning System for Fraudulent Credit Card Transaction Detectio,Miss Fadhlina Izzah Binti Saman
+machine learning,Employee Turnover and Retention Prediction Model using Classification Algorithms,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,Car Insurance Claim Fraud Detection using Machine Learning Classifiers,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,Stock Market Trend Classification using Technical Indicators and Random Forest,Miss Fadhlina Izzah Binti Saman
+machine learning,ML-Based Rainfall and Flash Flood Prediction for Urban Areas,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,Automated Classification of Mental Health Distress Level via Text Analysis,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,Predictive Modeling for Hotel Booking Cancellations and Revenue Management,Ts. Dr. Zamri Bin Abu Bakar
+machine learning,Machine Learning for Crypto Price Volatility Forecasting,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,ML-Based Skin Cancer Risk Assessment Tool using Patient Metadata,Miss Fadhlina Izzah Binti Saman
+machine learning,Patient Readmission Prediction for Hospitals using Tree-Based Classifiers,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,Machine Learning System for Predicting E-Commerce Delivery Delays,Miss Fadhlina Izzah Binti Saman
+machine learning,Automated Grading System for Short Answer Questions using NLP and ML,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,ML-Based Energy Consumption Prediction for Commercial Office Buildings,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,Predicting Customer Lifetime Value (CLV) in Retail using Machine Learning,Ts. Dr. Zamri Bin Abu Bakar
+machine learning,Machine Learning Approach for Automated Legal Document Classification,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,ML-Based Malicious URL Detection for Safe Web Browsing Extensions,Miss Fadhlina Izzah Binti Saman
+machine learning,Water Quality Assessment and Classification using Machine Learning,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,Predicting Optimal Harvest Time for Oil Palm Fruit Bunches using ML,Ts. Dr. Zamri Bin Abu Bakar
+machine learning,Machine Learning System for Phishing Website Detection via URL Features,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,Vehicle Fuel Efficiency Prediction Model using Vehicle Specifications,Miss Fadhlina Izzah Binti Saman
+machine learning,Machine Learning for Supply Chain Demand Forecasting in FMCG Sector,Ts. Dr. Zamri Bin Abu Bakar
+machine learning,Automated Grading of Fruit Quality for Export Standard using ML,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,Predicting Bank Customer Term Deposit Subscription using XGBoost,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,Machine Learning for Early Software Defect and Bug Prediction,Miss Fadhlina Izzah Binti Saman
+machine learning,ML-Based Detection of Insider Threats in Corporate IT Networks,Miss Fadhlina Izzah Binti Saman
+machine learning,Predicting Student Career Path Suitability using Aptitude and ML Models,Miss Fadhlina Izzah Binti Saman
+machine learning,Machine Learning System for Automatic Music Genre Classification,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,ML-Based Forest Fire Susceptibility Mapping and Risk Analysis,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,Predicting Retail Store Sales Performance using Holiday and Weather Data,Ts. Dr. Zamri Bin Abu Bakar
+machine learning,Machine Learning for Cyberbullying Detection on Social Media Platforms,Ts. Dr. Zamri Bin Abu Bakar
+machine learning,Automated Property Valuation System using Machine Learning Models,Pn. Nor Fadilah Tahar @ Yusoff
+machine learning,ML-Based Detection of Parkinson's Disease using Voice and Speech Metrics,Dr. Khairul Nurmazianna Binti Ismail
+machine learning,Machine Learning System for Optimizing Digital Ad Click-Through Rates (CTR),Miss Fadhlina Izzah Binti Saman
+virtual reality,Virtual Reality Real Estate Walkthrough and Customization Application,Ts. Dr. Chew Chiou Sheng
+virtual reality,VR Historical Reenactment System: The Battle of Malacca,Ts. Dr. Chew Chiou Sheng
+virtual reality,VR-Based Public Speaking Anxiety Therapy and Training Simulator,Ts. Dr. Chew Chiou Sheng
+virtual reality,Immersive Virtual Reality Classroom for Distance Learning Engagement,Ts. Dr. Chew Chiou Sheng
+virtual reality,VR Simulation for Underwater Scuba Diving Safety Training,Pn. Zamlina Binti Abdullah
+virtual reality,Virtual Reality Medical Training for Laparoscopic Surgery Simulation,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,VR Astronomy Exploration: An Immersive Journey through the Milky Way,Ts. Dr. Chew Chiou Sheng
+virtual reality,Virtual Reality Tourism: Immersive Exploration of Remote Malaysian Islands,Miss Nor Intan Shafini Binti Nasaruddin
+virtual reality,VR-Based Architectural walkthrough and Lightning Simulation Assessment,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,Virtual Reality Deep Sea Exploration and Marine Life Education System,Miss Nor Intan Shafini Binti Nasaruddin
+virtual reality,VR Serious Game for Military Tactical Combat and Strategy Training,Miss Nor Intan Shafini Binti Nasaruddin
+virtual reality,VR Meditation and Stress Relief Immersive Environment Application,Pn. Zamlina Binti Abdullah
+virtual reality,VR Simulation for Emergency Earthquake Evacuation in Schools,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,Virtual Reality Interactive Art Studio and 3D Sculpting Tool,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,VR Training Simulator for Tower Crane Operators in Construction Sites,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,VR-Based Anatomy Exploration for Veterinary Science Students,Ts. Dr. Chew Chiou Sheng
+virtual reality,Immersive VR History Lesson: Exploring the Ancient World Wonders,Miss Nor Intan Shafini Binti Nasaruddin
+virtual reality,VR Simulator for Police De-escalation Tactical Training,Ts. Dr. Chew Chiou Sheng
+virtual reality,Virtual Reality Retail Store Layout Design and Consumer Behavior Testing,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,VR-Based Interactive Geometry and Calculus Spatial Visualization Tool,Miss Nor Intan Shafini Binti Nasaruddin
+virtual reality,Immersive VR Training for Underground Coal Mine Safety Protocols,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,VR System for Phobia Treatment: Arachnophobia (Fear of Spiders),Pn. Zamlina Binti Abdullah
+virtual reality,Virtual Reality Concert and Live Performance Immersive Experience App,Ts. Dr. Chew Chiou Sheng
+virtual reality,VR-Based Industrial Robotics Programming and Operation Simulation,Ts. Dr. Chew Chiou Sheng
+virtual reality,VR Training Simulator for Oil and Gas Offshore Rig Workers,Pn. Zamlina Binti Abdullah
+virtual reality,Virtual Reality Sports Training: Immersive Basketball Shooting Analytics,Pn. Zamlina Binti Abdullah
+virtual reality,VR-Based Heritage Preservation of Traditional Malay Longhouses,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,VR Simulation for Air Traffic Control Tower Training Orientation,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,Immersive Virtual Reality Workspace for Remote Agile Team Collaboration,Miss Nor Intan Shafini Binti Nasaruddin
+virtual reality,VR Serious Game for Promoting Environmental Awareness and Recycling,Pn. Zamlina Binti Abdullah
+virtual reality,VR Forensic Science Crime Scene Investigation Training Simulation,Miss Nor Intan Shafini Binti Nasaruddin
+virtual reality,Virtual Reality Automotive Assembly Line Training for New Employees,Pn. Zamlina Binti Abdullah
+virtual reality,VR-Based Cognitive Rehabilitation for Elderly Dementia Patients,Pn. Zamlina Binti Abdullah
+virtual reality,Immersive VR Ecosystem for Biology Molecular Structure Interaction,Miss Nor Intan Shafini Binti Nasaruddin
+virtual reality,VR Simulator for Space Shuttle Landing Protocols Training,Ts. Dr. Chew Chiou Sheng
+virtual reality,Virtual Reality Product Design Review and Prototyping Collaborative System,Dr. Siti Feirusz Binti Ahmad Fesol
+virtual reality,VR-Based Wilderness Survival Skills Training Simulation,Ts. Dr. Chew Chiou Sheng
+virtual reality,VR Interactive Music Conducting and Symphony Orchestra Simulation,Ts. Dr. Chew Chiou Sheng
+virtual reality,Immersive VR System for Train Driver Cabin Familiarization,Ts. Dr. Chew Chiou Sheng
+virtual reality,VR Experience for Simulating Visual Impairments to Promote Empathy,Pn. Zamlina Binti Abdullah
+virtual reality,VR-Based Heavy Machinery Maintenance Training for Excavator Operators,Dr. Siti Feirusz Binti Ahmad Fesol
+optimization,Wireless Sensor Network Lifetime Optimization using Clustering Algorithms,Dr. Habibah Binti Ismail
+optimization,Hospital Nurse Shift Scheduling Optimization using Integer Linear Programming,Dr. Habibah Binti Ismail
+optimization,Water Distribution Network Pipe Sizing Optimization using Simulated Annealing,Dr. Habibah Binti Ismail
+optimization,Bus Transit Routing and Frequency Optimization for Smart Cities,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+optimization,Energy Efficient Routing Optimization in Mobile Ad-Hoc Networks (MANET),Dr. Nurbaity Binti Sabri
+optimization,Dynamic Pricing Optimization for Airline Ticket Booking Systems,En Sulaiman Bin Mahzan
+optimization,Crop Multi-Objective Land Allocation Optimization for Maximum Yield,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+optimization,Query Optimization in Distributed Databases using Evolutionary Algorithms,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+optimization,Electric Vehicle (EV) Charging Station Placement Optimization,Dr. Habibah Binti Ismail
+optimization,Container Loading and Packing Optimization for Shipping Logistics,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+optimization,Server Load Balancing Optimization in Data Centers using Fuzzy Logic,Dr. Nurbaity Binti Sabri
+optimization,Structural Weight Optimization of Truss Bridges using Metaheuristics,Dr. Habibah Binti Ismail
+optimization,Cutting Stock Problem Optimization in Apparel Manufacturing Industry,Dr. Nurbaity Binti Sabri
+optimization,Airline Crew Scheduling Optimization using Branch and Bound Algorithm,En Sulaiman Bin Mahzan
+optimization,Solar Panel Tilt Angle Optimization for Maximum Energy Harvesting,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+optimization,Cloud Task Scheduling Optimization using Whale Optimization Algorithm,Dr. Nurbaity Binti Sabri
+optimization,Microgrid Energy Management and Dispatch Optimization,En Sulaiman Bin Mahzan
+optimization,Campus Parking Space Allocation Optimization System,Dr. Habibah Binti Ismail
+optimization,Food Delivery Rider Assignment Optimization using Real-Time Heuristics,Dr. Nurbaity Binti Sabri
+optimization,Network Bandwidth Allocation Optimization for Video Streaming Services,En Sulaiman Bin Mahzan
+optimization,Capital Budgeting and Project Selection Optimization for Corporate Firms,Dr. Nurbaity Binti Sabri
+optimization,Automated Layout Optimization for Printed Circuit Boards (PCB),En Sulaiman Bin Mahzan
+optimization,Optimization of Wind Turbine Placement in Wind Farms using PSO,En Sulaiman Bin Mahzan
+optimization,Emergency Ambulance Deployment and Dispatch Location Optimization,Dr. Habibah Binti Ismail
+optimization,Cyber Security Firewalls Rule Base Optimization for Faster Packet Inspection,En Sulaiman Bin Mahzan
+optimization,Maintenance Scheduling Optimization for Railway Track Systems,Dr. Nurbaity Binti Sabri
+optimization,Automated Marketing Campaign Target Optimization using Predictive Analytics,Dr. Nurbaity Binti Sabri
+optimization,Irrigation Scheduling Optimization for Precision Agriculture using IoT,Dr. Habibah Binti Ismail
+optimization,Multi-Depot Vehicle Routing Optimization for FMCG Distributors,Dr. Habibah Binti Ismail
+optimization,University Exam Invigilator Duty Allocation Scheduling Optimization,Dr. Habibah Binti Ismail
+optimization,Thermal Comfort and HVAC Energy Optimization in Smart Buildings,En Sulaiman Bin Mahzan
+optimization,Drone Path Planning Optimization for Agricultural Surveillance,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+optimization,Hydroelectric Power Generation Scheduling Optimization Model,Dr. Nurbaity Binti Sabri
+optimization,Optimization of Retail Store Shelf Space Product Allocation,En Sulaiman Bin Mahzan
+optimization,Fuel Consumption Optimization for Maritime Fleet Routing,Dr. Habibah Binti Ismail
+optimization,Automated Timetable Optimization for Public Train Networks,Dr. Nurbaity Binti Sabri
+optimization,Resource Constraints Project Management (RCPM) Scheduling Optimization,En Sulaiman Bin Mahzan
+optimization,Optimization of 5G Base Station Placement for Maximum Coverage,Dr. Habibah Binti Ismail
+optimization,Waste-to-Energy Facility Location Selection Optimization using MCDM,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+optimization,Customer Churn Mitigation Marketing Strategy Budget Optimization,Ts. Dr. Zaid Mujaiyid Putra Bin Ahmad Baidowi
+optimization,Assembly Line Balancing Optimization in Automotive Manufacturing,Dr. Habibah Binti Ismail
+aspect-based sentiment analysis,ABSA on Digital Banking App Reviews using Attention-Based LSTM,Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,Monitoring Public Sentiment on Government Policies through Twitter ABSA,Dr. Nurulhuda Binti Zainuddin
+aspect-based sentiment analysis,ABSA for Tourist Destination Reviews on TripAdvisor,Dr. Mohamad Faiz Bin Dzulkanine
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis of Online Learning Platforms (Coursera/Udemy),Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,ABSA on Automobile Reviews for Automated Market Research,Dr. Nurulhuda Binti Zainuddin
+aspect-based sentiment analysis,Evaluating Hospital Service Quality using Aspect-Based Sentiment Analysis of Patient Feedback,Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,ABSA on Fast Food Restaurant Reviews using Hybrid Machine Learning,Pn. Nor Fadilah Tahar @ Yusoff
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis of Gaming Community Reviews on Steam,Pn. Salehah Binti Hamzah
+aspect-based sentiment analysis,ABSA for Electric Vehicles (EV) Customer Reviews Analysis,Dr. Mohamad Faiz Bin Dzulkanine
+aspect-based sentiment analysis,Cross-Lingual ABSA for Shopee and Lazada Product Reviews,Dr. Nurulhuda Binti Zainuddin
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis of Crypto Currency Discussions on Reddit,Dr. Nurulhuda Binti Zainuddin
+aspect-based sentiment analysis,ABSA on Job Marketplace Reviews (Glassdoor) for Company Culture Evaluation,Dr. Mohamad Faiz Bin Dzulkanine
+aspect-based sentiment analysis,Fine-Grained Sentiment Analysis of Smart Watch Reviews using RoBERTa,Pn. Nurazian Binti Mior Dahalan
+aspect-based sentiment analysis,ABSA on Courier and Logistics Delivery Services Customer Tweets,Dr. Mohamad Faiz Bin Dzulkanine
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis for Real Estate Property Reviews,Dr. Nurulhuda Binti Zainuddin
+aspect-based sentiment analysis,ABSA of Movie Streaming Services (Netflix/Disney+) Customer Feedback,Pn. Nor Fadilah Tahar @ Yusoff
+aspect-based sentiment analysis,Analyzing Online Pharmacy Reviews using Aspect-Based Sentiment Analysis,Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,ABSA on Grocery Delivery App Performance during Festive Seasons,Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis for Fitness and Gym Center Reviews,Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,ABSA of Insurance Policy Reviews using Transformer Models,Pn. Nor Fadilah Tahar @ Yusoff
+aspect-based sentiment analysis,Evaluating E-Book Reader Apps through Aspect-Based Sentiment Analysis,Dr. Mohamad Faiz Bin Dzulkanine
+aspect-based sentiment analysis,ABSA on Software-as-a-Service (SaaS) Product Reviews on G2 Crowd,Pn. Salehah Binti Hamzah
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis on Ride-Hailing App Driver Feedback,Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,ABSA for News Article Comments on Climate Change Impacts,Dr. Nurulhuda Binti Zainuddin
+aspect-based sentiment analysis,Sentiment Extraction of Hotel Room vs Service Aspects using Span-Based ABSA,Pn. Salehah Binti Hamzah
+aspect-based sentiment analysis,ABSA on Fashion Retail Brand Reviews on Instagram Comments,Pn. Nurazian Binti Mior Dahalan
+aspect-based sentiment analysis,Evaluating University Facilities through Aspect-Based Sentiment Analysis of Student Forums,Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,ABSA for Food Truck Customer Reviews using Naive Bayes and NLP,Pn. Nurazian Binti Mior Dahalan
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis of Smart Home Device Reviews on Amazon,Dr. Mohamad Faiz Bin Dzulkanine
+aspect-based sentiment analysis,ABSA on Audiobook App User Experience Reviews,Pn. Salehah Binti Hamzah
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis of Telehealth Mobile Apps during Pandemic,Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,ABSA for Cosmetics and Skincare Product Reviews Classification,Dr. Nurulhuda Binti Zainuddin
+aspect-based sentiment analysis,Evaluating Public Park Facilities using Location-Based ABSA Tweets,Dr. Mohamad Faiz Bin Dzulkanine
+aspect-based sentiment analysis,ABSA on Coffee Shop Chains Customer Reviews Analysis,Pn. Salehah Binti Hamzah
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis of Online Event Management App Reviews,Dr. Nurulhuda Binti Zainuddin
+aspect-based sentiment analysis,ABSA for Electronic Gadget Unboxing Video Transcript Sentiment Extraction,Ts. Dr. Nor Masri Bin Sahri
+aspect-based sentiment analysis,Evaluating Car Rental Services using Aspect-Based Sentiment Analysis,Dr. Mohamad Faiz Bin Dzulkanine
+aspect-based sentiment analysis,ABSA on Mental Health Support App Feedback for Feature Optimization,Dr. Mohamad Faiz Bin Dzulkanine
+aspect-based sentiment analysis,Aspect-Based Sentiment Analysis of Local Council Service Complaint Portals,Ts. Dr. Nor Masri Bin Sahri
+augmented reality,AR Guided Museum Exhibition for Interactive Historical Artifacts,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,Augmented Reality Simulation for Fire Extinguisher Training,En. Mohd Taufik Bin Mishan
+augmented reality,AR Flashcards for Visualizing Chemical Molecular Structures,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,Mobile AR Menu for Restaurants with 3D Food Visualization,Ts. Dr. Chew Chiou Sheng
+augmented reality,AR-Based Plant Identification and Botanical Learning Tool,Ts. Dr. Chew Chiou Sheng
+augmented reality,Augmented Reality Solar System Exploration Application for Primary Schools,Miss Fadilah Ezlina Binti Shahbudin
+augmented reality,AR Maintenance System for Network Server Racks,En. Mohd Taufik Bin Mishan
+augmented reality,AR-Enhanced Real Estate Property Virtual Tour Application,Miss Fadilah Ezlina Binti Shahbudin
+augmented reality,Location-Based AR Mobile Game for Historical Landmark Discovery,Miss Nor Intan Shafini Binti Nasaruddin
+augmented reality,AR Simulation for Architectural Blueprint 3D Visualization,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,AR Laboratory Safety Protocol Guidance Application,Dr. Khairul Nurmazianna Binti Ismail
+augmented reality,Augmented Reality Sandbox for Geography and Topographic Learning,Miss Nor Intan Shafini Binti Nasaruddin
+augmented reality,AR-Based First Aid and CPR Step-by-Step Training Guide,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,Mobile AR for Interactive Product Packaging Marketing,Dr. Khairul Nurmazianna Binti Ismail
+augmented reality,AR Assembly Assistant for Complex IKEA Furniture,En. Mohd Taufik Bin Mishan
+augmented reality,Augmented Reality Interface for Smart Home IoT Device Control,Dr. Khairul Nurmazianna Binti Ismail
+augmented reality,AR-Enhanced Geometry Learning Application for Secondary Schools,Ts. Dr. Chew Chiou Sheng
+augmented reality,AR Virtual Wardrobe and Outfit Fitting Assistant,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,AR Tool for Civil Engineering Bridge Construction Visualization,Miss Fadilah Ezlina Binti Shahbudin
+augmented reality,Interactive AR Map for Campus Orientation and Navigation,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,AR-Based Flight Cockpit Instrumentation Training for Aviation Students,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,Mobile AR Card Game with Interactive 3D Battle Elements,Miss Nor Intan Shafini Binti Nasaruddin
+augmented reality,AR-Enhanced Language Learning Tool using Object Recognition,Miss Fadilah Ezlina Binti Shahbudin
+augmented reality,AR Surgical Instrument Identification and Setup System,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,Augmented Reality for Electrical Circuit Troubleshooting and Safety,En. Mohd Taufik Bin Mishan
+augmented reality,AR Wildlife Safari Education Application with Realistic 3D Models,Ts. Dr. Chew Chiou Sheng
+augmented reality,WebAR Product Showcase for Luxury Watch Retailers,En. Mohd Taufik Bin Mishan
+augmented reality,AR Assistive Technology for Dyslexic Children Reading Improvement,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,AR Guidance System for Warehouse Inventory Pick-and-Pack Operations,Miss Nor Intan Shafini Binti Nasaruddin
+augmented reality,AR-Based Art Gallery Tour with Artist Commentary Overlay,Miss Nor Intan Shafini Binti Nasaruddin
+augmented reality,Mobile AR Fitness Trainer for Correct Workout Posture Real-Time Feedback,Miss Fadilah Ezlina Binti Shahbudin
+augmented reality,AR Visual Aid for Welding Technique Training,Ts. Dr. Chew Chiou Sheng
+augmented reality,AR Interactive Coloring Book for Creative Child Development,Dr. Khairul Nurmazianna Binti Ismail
+augmented reality,AR-Enhanced Traffic Sign Recognition and Driver Education,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,AR System for Geological Rock and Mineral Classification,En. Mohd Taufik Bin Mishan
+augmented reality,Mobile AR Tool for Estimating Physical Object Dimensions,Miss Fadilah Ezlina Binti Shahbudin
+augmented reality,AR Guided Hotel Facility Tour and Concierge Application,Miss Nor Intan Shafini Binti Nasaruddin
+augmented reality,AR Application for Traditional Malaysian Costume Cultural Appreciation,Ts. Dr. Chew Chiou Sheng
+augmented reality,AR-Based Astronomy Guide for Constellation Identification,En. Mohd Taufik Bin Mishan
+augmented reality,AR Guided Maintenance for Hydraulic Machinery Components,Pn. Nor Azida Binti Mohamed Noh
+augmented reality,AR Emergency Evacuation Route Visualization for High-Rise Buildings,Ts. Dr. Chew Chiou Sheng
